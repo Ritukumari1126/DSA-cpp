@@ -34,6 +34,7 @@ void printStack(stack<int> s){
 
     while(temp.size()>0){
         cout<<temp.top()<<" ";
+        s.push(temp.top());
         temp.pop();
     }
 }

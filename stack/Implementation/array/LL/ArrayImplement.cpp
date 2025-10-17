@@ -11,6 +11,7 @@ class Node{
     }
 };
 
+
 class Stack{
     public:
     int arr[5];
